@@ -12,7 +12,7 @@
 .room__name { font: 700 clamp(.8125rem, .6rem + .95vw, 1.25rem)/1.15 var(--font-head); overflow-wrap: anywhere; }
 .room__state { font-size: clamp(.75rem, .68rem + .3vw, .9375rem); line-height: 1.2; }
 .room[data-state="d"], .is-busy::before { background: var(--sun); }
-.room[data-state="h"], .is-prep::before { background: repeating-linear-gradient(45deg, var(--paper) 0 7px, #d5dcf0 7px 10px); }
+.room[data-state="h"], .is-prep::before { background: repeating-linear-gradient(45deg, var(--paper) 0 7px, var(--hatch) 7px 10px); }
 .room:hover { box-shadow: inset 0 0 0 3px var(--cobalt); }
 .room[aria-pressed="true"] { box-shadow: inset 0 0 0 4px var(--ink); }
 .room:focus-visible { outline-offset: -7px; z-index: 1; }
@@ -101,7 +101,7 @@
 .mini--ticket svg { flex: none; } .mini--ticket span { display: block; }
 .mini--rooms { display: grid; gap: var(--wall); padding: var(--wall); background: var(--ink); border-radius: var(--r-room); }
 .mini--rooms li { display: flex; justify-content: space-between; padding: .8rem 1rem; background: var(--paper); font-weight: 600; } .mini--rooms span { font-weight: 400; }
-.mini--rooms .is-busy { background: var(--sun); } .mini--rooms .is-prep { background: repeating-linear-gradient(45deg, var(--paper) 0 7px, #d5dcf0 7px 10px); }
+.mini--rooms .is-busy { background: var(--sun); } .mini--rooms .is-prep { background: repeating-linear-gradient(45deg, var(--paper) 0 7px, var(--hatch) 7px 10px); }
 .mini--rooms li::before { content: none; }
 .bar { position: relative; height: 16px; margin: .75rem 0; background: var(--paper); border: 2px solid var(--ink); }
 .bar i { display: block; height: 100%; background: var(--leaf-dark); } .bar b { position: absolute; top: -8px; bottom: -8px; width: 4px; background: var(--ink); }

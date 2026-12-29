@@ -14,6 +14,9 @@
   --line: #c6cee4;
   --field: #7a82ad;      /* form çerçevesi */
   --error: #b3261e;
+  --hatch: #d5dcf0;      /* hazırlanan oda taraması */
+  --on-ink: #dfe4f7;     /* koyu zeminde metin */
+  --ink-light: #35408a;  /* koyu zeminde logo */
 
   /* Yazı: Familjen Grotesk (başlık), Onest (metin) */
   --font-head: "Familjen Grotesk", "Trebuchet MS", sans-serif;
