@@ -45,7 +45,7 @@ await save('kardiyoloji', 1200, 900, `<rect width="1200" height="900" fill="${C.
  <clipPath id="w"><path d="M110 600V310a170 170 0 0 1 340 0v290z"/></clipPath><g clip-path="url(#w)"><rect x="100" y="100" width="360" height="520" fill="${C.leaf}"/>${tree(230, 370, 88)}${tree(390, 440, 56)}</g>
  ${arch(110, 140, 340, 460, 'none', `stroke="${C.ink}" stroke-width="16"`)}<path d="M280 140V600M110 400H450" stroke="${C.ink}" stroke-width="8"/>
  <rect x="560" y="150" width="500" height="270" rx="14" fill="${C.ink}"/><rect x="580" y="170" width="460" height="230" rx="4" fill="#26307a"/>
- <path d="M580 300h80l18-22 18 22h34l16 24 26-124 28 156 18-56h36l20-26 22 26h40l16 24 26-124 28 156 18-56h56" fill="none" stroke="${C.sun}" stroke-width="8" stroke-linejoin="round"/>
+ <clipPath id="s"><rect x="580" y="170" width="460" height="230"/></clipPath><path clip-path="url(#s)" d="M580 300h80l18-22 18 22h34l16 24 26-124 28 156 18-56h36l20-26 22 26h40l16 24 26-124 28 156 18-56h56" fill="none" stroke="${C.sun}" stroke-width="8" stroke-linejoin="round"/>
  <path d="M810 420v50" stroke="${C.ink}" stroke-width="18"/>
  <path d="M520 560l150-10v40H520z" fill="${C.sun}"/><path d="M500 590h560a14 14 0 0 1 14 14v36H500z" fill="${C.paper}"/><rect x="500" y="636" width="574" height="24" fill="${C.cobalt}"/><path d="M560 660v110M1010 660v110" stroke="${C.line}" stroke-width="18"/><path d="M520 770h90M965 770h90" stroke="${C.line}" stroke-width="18" stroke-linecap="round"/>
  <rect x="1096" y="470" width="70" height="300" rx="8" fill="${C.paper}"/><rect x="1108" y="490" width="46" height="60" fill="${C.leaf}"/><circle cx="1131" cy="590" r="12" fill="${C.sun}"/>`);
