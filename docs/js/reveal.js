@@ -1,6 +1,6 @@
 // Kaydırma animasyonu: ekrana giren öğeler yerine kayar.
 // İçerik hiç gizlenmez; hareket azaltma açıksa bu dosya hiçbir şey yapmaz.
-const items = document.querySelectorAll('.visit li, .doctor, .feature__text, .system__mini, .exams__list > li, .lead-doc');
+const items = document.querySelectorAll('.visit li, .slider__track, .feature__text, .system__mini, .exams__list > li, .lead-doc');
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const seen = new IntersectionObserver((entries) => {
     for (const { target, isIntersecting } of entries) {
