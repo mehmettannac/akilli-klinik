@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mehmettannac.github.io/akilli-klinik/sitemap.xml
