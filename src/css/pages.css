@@ -1,0 +1,78 @@
+/* Ana sayfa: hero ve kat planı */
+.hero { padding-block: clamp(2rem, 1rem + 3vw, 4rem) var(--section); }
+.hero .grid { row-gap: var(--s5); }
+.plan { display: grid; gap: var(--wall); padding: var(--wall); background: var(--ink); border-radius: var(--r-room);
+  grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(5.25rem, 1fr));
+  grid-template-areas: "bekleme bekleme kardiyo kardiyo" "kayit avlu avlu goz" "lab avlu avlu goruntu" "cocuk cocuk dahiliye dahiliye"; }
+.court { grid-area: avlu; background: var(--leaf); overflow: hidden; }
+.court svg { width: 100%; height: 100%; }
+.room { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: .25rem; min-width: 0; padding: .6rem .6rem .55rem; border: 0; border-radius: 0; background: var(--paper); text-align: left; cursor: pointer; transition: background-color .3s; }
+.room--bekleme { grid-area: bekleme; } .room--kardiyo { grid-area: kardiyo; } .room--kayit { grid-area: kayit; } .room--goz { grid-area: goz; }
+.room--lab { grid-area: lab; } .room--goruntu { grid-area: goruntu; } .room--cocuk { grid-area: cocuk; } .room--dahiliye { grid-area: dahiliye; }
+.room__name { font: 700 clamp(.8125rem, .6rem + .95vw, 1.25rem)/1.15 var(--font-head); overflow-wrap: anywhere; }
+.room__state { font-size: clamp(.75rem, .68rem + .3vw, .9375rem); line-height: 1.2; }
+.room[data-state="d"], .is-busy::before { background: var(--sun); }
+.room[data-state="h"], .is-prep::before { background: repeating-linear-gradient(45deg, var(--paper) 0 7px, #d5dcf0 7px 10px); }
+.room:hover { box-shadow: inset 0 0 0 3px var(--cobalt); }
+.room[aria-pressed="true"] { box-shadow: inset 0 0 0 4px var(--ink); }
+.room:focus-visible { outline-offset: -7px; z-index: 1; }
+/* Kapılar: duvarda avluya açılan boşluk */
+.room::after { content: ""; position: absolute; background: var(--leaf); }
+.room--bekleme::after, .room--kardiyo::after { bottom: calc(-1 * var(--wall)); height: var(--wall); width: 2.25rem; }
+.room--bekleme::after { right: 18%; } .room--kardiyo::after { left: 18%; }
+.room--cocuk::after, .room--dahiliye::after { top: calc(-1 * var(--wall)); height: var(--wall); width: 2.25rem; }
+.room--cocuk::after { right: 18%; } .room--dahiliye::after { left: 18%; }
+.room--kayit::after, .room--lab::after { right: calc(-1 * var(--wall)); width: var(--wall); height: 2rem; top: 35%; }
+.room--goz::after, .room--goruntu::after { left: calc(-1 * var(--wall)); width: var(--wall); height: 2rem; top: 35%; }
+
+.hour { margin-top: var(--s2); }
+.hour label { display: flex; justify-content: space-between; font-weight: 600; }
+.hour output { font: 700 1.375rem/1.2 var(--font-head); font-variant-numeric: tabular-nums; }
+.hour input { width: 100%; height: 44px; margin: 0; accent-color: var(--cobalt); cursor: pointer; }
+.legend { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: var(--fs-small); }
+.legend li { display: flex; align-items: center; gap: .5rem; }
+.legend li::before { content: ""; width: 18px; height: 18px; border: 2px solid var(--ink); }
+.readout { margin-top: var(--s2); padding: 1rem 0 0; border-top: 2px solid var(--ink); min-height: 11.5rem; }
+.readout__name { font: 700 1.375rem/1.25 var(--font-head); }
+.readout dl { display: flex; gap: 2rem; margin-top: .5rem; }
+.readout dt { font-size: var(--fs-small); color: var(--ink-soft); } .readout dd { font-weight: 650; }
+.readout__note { margin-top: .5rem; font-size: var(--fs-small); color: var(--ink-soft); }
+@media (min-width: 768px) {
+  .plan { grid-template-rows: repeat(4, 7.5rem); } .room { padding: .9rem; }
+  .plan-wrap { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--gutter); }
+  .plan { grid-column: 1 / -1; } .hour { grid-column: 1; } .legend { grid-column: 1; align-content: start; } .readout { grid-column: 2; grid-row: 2 / span 2; min-height: 10rem; }
+}
+@media (min-width: 1000px) {
+  .hero__text { grid-column: 1 / span 5; padding-top: 2.5rem; } .hero__plan { grid-column: 6 / span 7; }
+}
+
+/* Ziyaret adımları: koridor çizgisi */
+.visit { margin-top: var(--s5); }
+.visit li { position: relative; padding: 0 0 2.25rem 2.75rem; border-left: var(--wall) solid var(--ink); }
+.visit li:last-child { padding-bottom: 0; }
+.visit li::before { content: ""; position: absolute; left: calc(-1 * var(--wall) - 11px); top: 0; width: 28px; height: 34px; background: var(--leaf); border: 4px solid var(--ink); border-radius: var(--r-arch); }
+.visit h3 { padding-top: .25rem; margin-bottom: .35rem; }
+@media (min-width: 900px) {
+  .visit__title.visit__title { grid-column: 1 / span 4; } .visit.visit { grid-column: 6 / span 7; margin: 0; }
+}
+
+/* Doktor kaydırıcısı */
+.slider__head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: var(--s4); }
+.slider__btns { display: flex; gap: .5rem; }
+.round { display: grid; place-content: center; width: 48px; height: 48px; border: 2px solid var(--ink); border-radius: var(--r-field); background: none; cursor: pointer; }
+.round:hover:not(:disabled) { background: var(--ink); color: var(--paper); }
+.round:disabled { color: var(--field); border-color: var(--line); cursor: not-allowed; }
+.slider__track { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: min(70vw, 17.25rem); gap: var(--gutter); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; scrollbar-width: thin; scrollbar-color: var(--field) transparent; }
+.slider__track li { scroll-snap-align: start; }
+.doctor img { width: 100%; border-radius: var(--r-arch); margin-bottom: 1rem; }
+.doctor p { color: var(--ink-soft); }
+@media (prefers-reduced-motion: no-preference) { .slider__track { scroll-behavior: smooth; } }
+
+/* Kardiyoloji tanıtımı */
+.feature { background: var(--leaf); }
+.feature .grid { align-items: center; }
+.feature__img { margin-inline: calc(-1 * var(--pad, 1.25rem)); }
+.feature__text { padding-block: var(--s5); }
+@media (min-width: 900px) {
+  .feature .feature__img { grid-column: 1 / span 7; margin: 0; } .feature .feature__text { grid-column: 9 / span 4; }
+}
