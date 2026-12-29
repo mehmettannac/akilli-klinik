@@ -52,3 +52,9 @@
 /* G tuşu: 12 kolon kontrolü */
 .show-grid::after { content: ""; position: fixed; z-index: 99; inset: 0; margin-inline: auto; width: min(100% - 4rem, var(--container)); pointer-events: none;
   background: repeating-linear-gradient(90deg, rgb(255 0 90 / .14) 0 calc((100% - 11 * var(--gutter)) / 12), transparent 0 calc((100% - 11 * var(--gutter)) / 12 + var(--gutter))); }
+
+/* Kaydırma animasyonu (js/reveal.js) */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { transition: transform .5s cubic-bezier(.2, .8, .3, 1); }
+  .reveal.is-waiting { transform: translateY(36px); }
+}

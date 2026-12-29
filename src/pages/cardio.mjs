@@ -22,7 +22,7 @@ export default (h) => {
   return {
     title: t('Kardiyoloji | Avlu Akıllı Klinik', 'Cardiology | Avlu Smart Clinic'),
     description: t('EKG, eko ve efor testi tek odada. Muayene nasıl geçer, yanında ne getirmelisin, sonuç ne zaman çıkar?', 'ECG, echo and stress test in one room. How the visit goes, what to bring and when results arrive.'),
-    scripts: ['ecg'],
+    scripts: ['ecg', 'reveal'],
     schema: { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     main: `
 <section class="page-head page-head--sun"><div class="container grid">

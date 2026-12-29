@@ -26,6 +26,7 @@ export default (h) => {
   return {
     title: t('Akıllı sistemler | Avlu Akıllı Klinik', 'Smart systems | Avlu Smart Clinic'),
     description: t('Karekodla giriş, kamerasız oda takibi, hava ölçümü ve anlaşılır tahlil sonuçları: Avlu’daki sistemler ne yapar?', 'QR entry, camera-free room tracking, air monitoring and readable results: what the systems at Avlu do.'),
+    scripts: ['reveal'],
     main: `
 <section class="page-head"><div class="container grid">
   <div class="page-head__text stack"><h1>${t('Bina çalışır, sen dinlenirsin', 'The building works while you rest')}</h1>

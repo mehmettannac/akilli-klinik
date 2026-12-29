@@ -14,7 +14,7 @@ export default (h) => {
   return {
     title: t('Avlu Akıllı Klinik | Sırada değil, avluda bekle', 'Avlu Smart Clinic | Wait in the courtyard, not in line'),
     description: t('Oda doluluğunu canlı gösteren, randevudan sonuca kadar telefonundan takip ettiğin akıllı klinik.', 'A smart clinic that shows room availability live and lets you follow your visit from booking to results on your phone.'),
-    scripts: ['plan', 'slider'],
+    scripts: ['plan', 'slider', 'reveal'],
     main: `
 <section class="hero"><div class="container grid">
   <div class="hero__text stack">
