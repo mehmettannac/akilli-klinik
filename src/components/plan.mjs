@@ -23,6 +23,6 @@ export const plan = ({ t }) => `
     <label for="hour">${t('Günün saati', 'Time of day')} <output for="hour" data-hour>11:00</output></label>
     <input id="hour" type="range" min="0" max="8" step="1" value="2">
   </div>
-  <ul class="legend"><li class="is-free">${t('Boş', 'Free')}</li><li class="is-busy">${t('Dolu', 'In use')}</li><li class="is-prep">${t('Hazırlanıyor', 'Being prepared')}</li></ul>
+  <ul class="legend"><li class="is-free">${t('Boş', 'Free')}</li><li class="is-busy">${t('Dolu', 'In use')}</li><li class="is-prep">${t('Hazırlanıyor', 'Preparing')}</li></ul>
   <div class="readout" aria-live="polite" data-readout></div>
 </div>`;
