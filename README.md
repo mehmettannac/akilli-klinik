@@ -32,10 +32,21 @@ npm run images   # çizimleri yeniden üretir (yalnızca çizim değişirse)
 | `src/css/tokens.css` | Stil rehberi: renk, font, boşluk, köşe yarıçapı |
 | `src/components` | Header, footer, buton, form alanı, kat planı, kaydırıcı |
 | `src/pages` | Sayfa içerikleri, Türkçe ve İngilizce bir arada |
-| `src/js` | Menü, kat planı, kaydırıcı, EKG çizgisi, form |
+| `src/js` | Menü, kat planı, kaydırıcı, EKG çizgisi, kaydırma animasyonu, form |
 | `docs` | Yayınlanan çıktı (elle düzenlenmez) |
 
 Klavyede **G** tuşu 12 kolonlu gridi gösterir.
+
+## Sayfalar
+
+| Türkçe | English |
+| --- | --- |
+| [Ana sayfa](https://mehmettannac.github.io/akilli-klinik/) | [Home](https://mehmettannac.github.io/akilli-klinik/en/) |
+| [Akıllı sistemler](https://mehmettannac.github.io/akilli-klinik/akilli-sistemler.html) | [Smart systems](https://mehmettannac.github.io/akilli-klinik/en/smart-systems.html) |
+| [Kardiyoloji](https://mehmettannac.github.io/akilli-klinik/kardiyoloji.html) | [Cardiology](https://mehmettannac.github.io/akilli-klinik/en/cardiology.html) |
+| [İletişim](https://mehmettannac.github.io/akilli-klinik/iletisim.html) | [Contact](https://mehmettannac.github.io/akilli-klinik/en/contact.html) |
+
+Bulunamayan adreslerde iki dilde özel 404 sayfası açılır.
 
 ## Kaynaklar
 
