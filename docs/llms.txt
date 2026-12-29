@@ -7,10 +7,12 @@
 - [Ana sayfa](https://mehmettannac.github.io/akilli-klinik/): Saate göre değişen kat planı, ziyaret adımları, doktorlar
 - [Akıllı sistemler](https://mehmettannac.github.io/akilli-klinik/akilli-sistemler.html): Karekodla giriş, oda takibi, hava ölçümü, sonuç ekranı
 - [Kardiyoloji](https://mehmettannac.github.io/akilli-klinik/kardiyoloji.html): Testler, hazırlık listesi, sık sorulanlar
+- [3B tur](https://mehmettannac.github.io/akilli-klinik/tur.html): Kliniğin üç boyutlu gezintisi
 - [İletişim](https://mehmettannac.github.io/akilli-klinik/iletisim.html): Örnek randevu formu
 
 ## English
 - [Home](https://mehmettannac.github.io/akilli-klinik/en/)
 - [Smart systems](https://mehmettannac.github.io/akilli-klinik/en/smart-systems.html)
 - [Cardiology](https://mehmettannac.github.io/akilli-klinik/en/cardiology.html)
+- [3D tour](https://mehmettannac.github.io/akilli-klinik/en/tour.html)
 - [Contact](https://mehmettannac.github.io/akilli-klinik/en/contact.html)

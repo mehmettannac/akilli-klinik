@@ -6,11 +6,11 @@ Kurgusal bir akıllı klinik için Türkçe ve İngilizce, mobile first web site
 
 ## Sayfalar
 
-Ana sayfa, Akıllı sistemler, Kardiyoloji, İletişim ve özel 404 sayfası. Her sayfanın Türkçe ve İngilizce sürümü vardır.
+Ana sayfa, Akıllı sistemler, Kardiyoloji, İletişim, [3B tur](https://mehmettannac.github.io/akilli-klinik/tur.html) ve özel 404 sayfası. Her sayfanın Türkçe ve İngilizce sürümü vardır.
 
 ## Teknolojiler
 
-HTML, CSS, JavaScript, Node.js, GitHub Pages
+HTML, CSS, JavaScript, Three.js, Node.js, GitHub Pages
 
 ## Kurulum
 
