@@ -227,7 +227,7 @@ function build() {
 
     const b = ((time * RATE) % 1 + 1) % 1, beat = calm ? 0 : Math.exp(-(((b - .38) / .07) ** 2)) + .45 * Math.exp(-(((b - .62) / .08) ** 2));
     heart.scale.setScalar(.62 * (1 + beat * .17));
-    heart.rotation.y = -.75 + Math.sin(time * .6) * .5;
+    heart.rotation.y = -1.05 + Math.sin(time * .6) * .42;
     rings.forEach((m, j) => { const q = (b + .62 + j * .16) % 1; m.scale.setScalar(.55 + q * 1.1); m.material.opacity = calm ? 0 : (1 - q) * .8; m.quaternion.copy(camera.quaternion); });
     if (u > 1.4 && u < 4) drawEcg(time);
     trees.forEach((g, j) => { g.rotation.z = Math.sin(time * .9 + j * 2) * .035; g.rotation.x = Math.cos(time * .7 + j) * .025; });
