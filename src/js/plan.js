@@ -1,7 +1,7 @@
 // Saat kaydırıcısı ve oda seçimi. Veri örnektir: b = boş, d = dolu, h = hazırlanıyor (09:00-17:00).
 const day = {
-  bekleme: 'bddddbddb', kardiyo: 'dhddbhddb', kayit: 'ddbbdbbdb', goz: 'bdhddbdhb', lab: 'dddhbbdbb',
-  cocuk: 'hddbdbddh', dahiliye: 'bdddhbdbd', goruntu: 'bhddbbhdb',
+  bekleme: 'bbdbdbbdb', kardiyo: 'dhdbdbhdb', kayit: 'dbbdbbdbb', goz: 'bdhdbbdhb', lab: 'ddbhbdbbb',
+  cocuk: 'hbddbdbdh', dahiliye: 'bdbdhbdbd', goruntu: 'bhddbbhdb',
 };
 const tr = document.documentElement.lang === 'tr';
 const text = tr

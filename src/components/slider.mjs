@@ -4,7 +4,7 @@ export const doctors = [
   ['kerem', 'Dr. Kerem Altınok', 'Göz',          'Eye care',          'Salı, perşembe',            'Tuesday, Thursday'],
   ['nil',   'Dr. Nil Varlı',     'Çocuk',        'Paediatrics',       'Hafta içi her gün',         'Every weekday'],
   ['tarik', 'Dr. Tarık Ünsal',   'Dahiliye',     'Internal medicine', 'Pazartesi, salı, perşembe', 'Monday, Tuesday, Thursday'],
-  ['asya',  'Dr. Asya Demirel',  'Görüntüleme',  'Imaging',           'Çarşamba, cuma',            'Wednesday, Friday'],
+  ['asya',  'Dr. Asya Demirel',  'Röntgen',      'X-ray',           'Çarşamba, cuma',            'Wednesday, Friday'],
 ];
 export const slider = (h) => {
   const { t } = h;

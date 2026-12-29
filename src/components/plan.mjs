@@ -4,10 +4,10 @@ export const rooms = [
   ['kardiyo',   'Kardiyoloji',    'Cardiology'],
   ['kayit',     'Kayıt',          'Check-in'],
   ['goz',       'Göz',            'Eye care'],
-  ['lab',       'Laboratuvar',    'Laboratory'],
+  ['lab',       'Tahlil',         'Lab tests'],
   ['cocuk',     'Çocuk',          'Paediatrics'],
   ['dahiliye',  'Dahiliye',       'Internal med.'],
-  ['goruntu',   'Görüntüleme',    'Imaging'],
+  ['goruntu',   'Röntgen',        'X-ray'],
 ];
 export const plan = ({ t }) => `
 <div class="plan-wrap" data-plan>
@@ -20,8 +20,8 @@ export const plan = ({ t }) => `
       <rect x="112" y="48" width="52" height="34" rx="2" fill="#dbe9ff" stroke="#2a43cf" stroke-width="2"/></svg></div>
   </div>
   <div class="hour">
-    <label for="hour">${t('Günün saati', 'Time of day')} <output for="hour" data-hour>10:00</output></label>
-    <input id="hour" type="range" min="0" max="8" step="1" value="1">
+    <label for="hour">${t('Günün saati', 'Time of day')} <output for="hour" data-hour>11:00</output></label>
+    <input id="hour" type="range" min="0" max="8" step="1" value="2">
   </div>
   <ul class="legend"><li class="is-free">${t('Boş', 'Free')}</li><li class="is-busy">${t('Dolu', 'In use')}</li><li class="is-prep">${t('Hazırlanıyor', 'Being prepared')}</li></ul>
   <div class="readout" aria-live="polite" data-readout></div>
