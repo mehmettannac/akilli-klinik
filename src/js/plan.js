@@ -29,6 +29,7 @@ function render() {
   const msg = s === 'b' ? text.now : s === 'h' ? text.prep : free < 0 ? text.full : text.wait(clock(free));
   panel.innerHTML = `<p class="readout__name">${rooms[k].querySelector('.room__name').textContent}: ${text[s].toLocaleLowerCase(tr ? 'tr' : 'en')}</p><p>${msg}</p>
     <dl><div><dt>${text.temp}</dt><dd>${21 + (k + i) % 3} °C</dd></div><div><dt>${text.air}</dt><dd>${(s === 'd' ? 640 : 460) + k * 12} ppm</dd></div></dl><p class="readout__note">${text.note}</p>`;
+  wrap.dispatchEvent(new Event('plan:render')); // 3B katman yükseklikleri günceller
 }
 range.addEventListener('input', render);
 rooms.forEach((r) => r.addEventListener('click', () => { active = r.dataset.room; render(); }));
