@@ -44,7 +44,8 @@ ${id === '404' && lang === 'tr' ? `<script>if (location.pathname.startsWith('${B
 ${header(h)}
 <main id="main" tabindex="-1">${main}</main>
 ${footer(h)}
-${['menu', ...scripts].map((s) => `<script type="module" src="${asset(`js/${s}.js`)}"></script>`).join('\n')}
+${id === 'tour' ? '' : `<a class="tour-fab" href="${h.link('tour')}"><span class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>${t('3B tura çık', 'Take the 3D tour')}</a>`}
+${['menu', ...scripts, 'depth'].map((s) => `<script type="module" src="${asset(`js/${s}.js`)}"></script>`).join('\n')}
 </body>
 </html>
 `;
