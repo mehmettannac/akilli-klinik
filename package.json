@@ -1,0 +1,13 @@
+{
+  "name": "akilli-klinik",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Avlu Akıllı Klinik: Web Tasarımının Temelleri final projesi",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "images": "node scripts/images.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "devDependencies": { "sharp": "^0.35.5" }
+}
